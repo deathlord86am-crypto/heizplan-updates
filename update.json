@@ -1,9 +1,9 @@
 {
-  "versionCode": 6,
-  "versionName": "1.4.1",
-  "apk": "heizplan-6.apk",
-  "sha256": "6bbb868ea289fa0f9ea59abf72bf57f90e0f2d78332fbdfbef90bd0f44cb8aa6",
+  "versionCode": 7,
+  "versionName": "1.5",
+  "apk": "heizplan-7.apk",
+  "sha256": "b680323dd699b12be042d337a7fa1f4e93a272e9d44a69e2676e92d487420b44",
   "neuerungen": [
-    "Absturz beim Start behoben (fehlende Berechtigung für die Update-Prüfung)"
+    "Katalog: rund 150 recherchierte Produktserien (Heizkörper, Wärmepumpen, Gasgeräte, Pumpen, Ventile, MAG, FBH, Fittings) mit Kenndaten und Quelle; werden beim Update automatisch ergänzt"
   ]
 }
