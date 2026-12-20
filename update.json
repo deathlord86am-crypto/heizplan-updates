@@ -1,10 +1,10 @@
 {
-  "versionCode": 18,
-  "versionName": "1.11.1",
-  "apk": "heizplan-18.apk",
-  "sha256": "7d330133f0687da3c342bff21831c2a5a1973064feb3a131b0d6936d621c7f56",
+  "versionCode": 19,
+  "versionName": "1.11.2",
+  "apk": "heizplan-19.apk",
+  "sha256": "48d3f08ec5733a3c7b4f6f1fcbf57d9f406cf758cdf33a090a635faf3cdeb7a6",
   "neuerungen": [
-    "Ausmessen: verständliche Meldung, wenn die gemessene Höhe oder Breite nach Abzug der Abstände nicht reicht – keine negativen Maße mehr",
-    "Hinweis bei ungewöhnlichen Messwerten (Referenz oder Messpunkte prüfen)"
+    "Absturz im Reiter Ergebnis behoben, wenn die Norm-Außentemperatur unsinnig eingetragen war – jetzt mit Hinweis",
+    "Neuer Zufallstest: 8.400 zufällige Bedienschritte in beliebiger Reihenfolge ohne Absturz"
   ]
 }
