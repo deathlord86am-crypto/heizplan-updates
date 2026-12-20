@@ -1,11 +1,11 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "apk": "heizplan-4.apk",
-  "sha256": "4772249c2d06fd0c1a38c78febf98047a3c4012b403f3550e9a6236f8a26ad76",
+  "versionCode": 5,
+  "versionName": "1.4",
+  "apk": "heizplan-5.apk",
+  "sha256": "4691ed4c366a6697e18c7d091cbe5ed09f17c193189b5108ed092ad58d667102",
   "neuerungen": [
-    "Systemtemperaturen 75/65, 55/45 und 45/35 °C mit einem Tipp wählbar",
-    "Wärmeerzeuger auswählbar mit Empfehlung der passenden Systemtemperatur",
-    "Prüfung, ob die Heizflächen bei jeder Temperatur alle Räume versorgen"
+    "Spreizung frei wählbar (5, 7, 10, 15, 20 K oder eigene)",
+    "Empfohlene Spreizung je Wärmeerzeuger, für Fußbodenheizung und Einrohrring",
+    "Bewertung der Systemtemperatur mit dem tatsächlichen Rücklauf"
   ]
 }
