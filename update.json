@@ -1,10 +1,13 @@
 {
-  "versionCode": 15,
-  "versionName": "1.9.1",
-  "apk": "heizplan-15.apk",
-  "sha256": "79fb7158b32f76de7e369daeecb0072a36aced7fc878d89d137ced0694c3606f",
+  "versionCode": 16,
+  "versionName": "1.10",
+  "apk": "heizplan-16.apk",
+  "sha256": "abb8dc7cac427b7b7d25d14782de3e0da5b51183934be44c4102fdbadad4d6ff",
   "neuerungen": [
-    "„Weiter“ im Fortschritt reagiert jetzt immer und sagt, was als Nächstes zu tun ist",
-    "Schritt Gebäude gilt als erledigt, sobald Name, Kunde, Adresse oder Wärmeerzeuger eingetragen sind"
+    "Heizlastberechnungen anderer Programme als PDF einlesen",
+    "Kontrollrechnung: W/m² nach Baujahr, Innentemperaturen, Außentemperatur, Summen",
+    "Als neues Projekt übernehmen oder Raum für Raum mit HeizPlan vergleichen",
+    "Kontrolle als Text teilen",
+    "Bedienungsanleitung ergänzt"
   ]
 }
