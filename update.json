@@ -1,9 +1,10 @@
 {
-  "versionCode": 7,
-  "versionName": "1.5",
-  "apk": "heizplan-7.apk",
-  "sha256": "b680323dd699b12be042d337a7fa1f4e93a272e9d44a69e2676e92d487420b44",
+  "versionCode": 8,
+  "versionName": "1.5.1",
+  "apk": "heizplan-8.apk",
+  "sha256": "3f942935d8ff91f9f88895f61dd058e85bc34d13b276a909883ebb6c89cc9126",
   "neuerungen": [
-    "Katalog: rund 150 recherchierte Produktserien (Heizkörper, Wärmepumpen, Gasgeräte, Pumpen, Ventile, MAG, FBH, Fittings) mit Kenndaten und Quelle; werden beim Update automatisch ergänzt"
+    "Behoben: Update-Prüfung stürzte unter Android 8 ab",
+    "Schutz vor Datenverlust: beschädigte Projektdatei wird gesichert statt überschrieben"
   ]
 }
