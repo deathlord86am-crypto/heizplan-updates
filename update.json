@@ -1,11 +1,9 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apk": "heizplan-5.apk",
-  "sha256": "4691ed4c366a6697e18c7d091cbe5ed09f17c193189b5108ed092ad58d667102",
+  "versionCode": 6,
+  "versionName": "1.4.1",
+  "apk": "heizplan-6.apk",
+  "sha256": "6bbb868ea289fa0f9ea59abf72bf57f90e0f2d78332fbdfbef90bd0f44cb8aa6",
   "neuerungen": [
-    "Spreizung frei wählbar (5, 7, 10, 15, 20 K oder eigene)",
-    "Empfohlene Spreizung je Wärmeerzeuger, für Fußbodenheizung und Einrohrring",
-    "Bewertung der Systemtemperatur mit dem tatsächlichen Rücklauf"
+    "Absturz beim Start behoben (fehlende Berechtigung für die Update-Prüfung)"
   ]
 }
