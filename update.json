@@ -1,9 +1,9 @@
 {
-  "versionCode": 10,
-  "versionName": "1.6.1",
-  "apk": "heizplan-10.apk",
-  "sha256": "3a55878d6b3fb04b72e5c8d157cbfab61882d66c2c0917cb60b627bffe9857c2",
+  "versionCode": 11,
+  "versionName": "1.7",
+  "apk": "heizplan-11.apk",
+  "sha256": "2ccbe0c023d6042f9f4c628d9358f7adc03996131cc14a0384b7a49655326dd3",
   "neuerungen": [
-    "Kleine Textkorrekturen (Hinweis bei beschädigten Daten, Zahlenformat in Prüfhinweisen)"
+    "Bedienungsanleitung mit Bildern direkt in der App (Mehr → Bedienungsanleitung), zum Lesen, Vergrößern, Teilen und Drucken"
   ]
 }
