@@ -1,10 +1,14 @@
 {
-  "versionCode": 8,
-  "versionName": "1.5.1",
-  "apk": "heizplan-8.apk",
-  "sha256": "3f942935d8ff91f9f88895f61dd058e85bc34d13b276a909883ebb6c89cc9126",
+  "versionCode": 9,
+  "versionName": "1.6",
+  "apk": "heizplan-9.apk",
+  "sha256": "66d49ca71e7a189e3d0a5e7b43f01469dcccc16fa5a9edf38416032d3ff5d6dc",
   "neuerungen": [
-    "Behoben: Update-Prüfung stürzte unter Android 8 ab",
-    "Schutz vor Datenverlust: beschädigte Projektdatei wird gesichert statt überschrieben"
+    "Automatische Sicherung (täglich im App-Speicher, auf Wunsch in einen Ordner; ältere Stände wiederherstellbar)",
+    "Raum duplizieren und ganzes Geschoss kopieren",
+    "Prüfhinweise bei unplausiblen Eingaben",
+    "Rechnung, Abschlags- und Schlussrechnung mit fortlaufender Nummer",
+    "Heizkörper-CSV-Vorlage; Herstellerdaten werden bei Vorschlägen bevorzugt",
+    "Dunkles Design wählbar"
   ]
 }
