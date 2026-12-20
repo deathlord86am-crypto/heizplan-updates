@@ -1,13 +1,11 @@
 {
-  "versionCode": 16,
-  "versionName": "1.10",
-  "apk": "heizplan-16.apk",
-  "sha256": "abb8dc7cac427b7b7d25d14782de3e0da5b51183934be44c4102fdbadad4d6ff",
+  "versionCode": 17,
+  "versionName": "1.11",
+  "apk": "heizplan-17.apk",
+  "sha256": "cbe517975c55b028beb14c3578c7423ff8ebb5019af294652b858e4da2192e14",
   "neuerungen": [
-    "Heizlastberechnungen anderer Programme als PDF einlesen",
-    "Kontrollrechnung: W/m² nach Baujahr, Innentemperaturen, Außentemperatur, Summen",
-    "Als neues Projekt übernehmen oder Raum für Raum mit HeizPlan vergleichen",
-    "Kontrolle als Text teilen",
+    "Wissensdatenbank: Förderung (KfW, BAFA, Steuerbonus), Gebäudemodernisierungsgesetz, BGB/VOB, DVGW, F-Gase, Fristen – mit Quellen",
+    "Suche findet auch Wissens-Einträge",
     "Bedienungsanleitung ergänzt"
   ]
 }
