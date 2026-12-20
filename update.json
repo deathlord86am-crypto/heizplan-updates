@@ -1,9 +1,14 @@
 {
-  "versionCode": 11,
-  "versionName": "1.7",
-  "apk": "heizplan-11.apk",
-  "sha256": "2ccbe0c023d6042f9f4c628d9358f7adc03996131cc14a0384b7a49655326dd3",
+  "versionCode": 12,
+  "versionName": "1.8",
+  "apk": "heizplan-12.apk",
+  "sha256": "c188fce1ff85a425aec7d1482e1f267b0aabd16cb4972e7083923bafbd135c36",
   "neuerungen": [
-    "Bedienungsanleitung mit Bildern direkt in der App (Mehr → Bedienungsanleitung), zum Lesen, Vergrößern, Teilen und Drucken"
+    "Alle Reiter sichtbar, Fortschrittsleiste mit „Weiter“, einfache und Profi-Ansicht",
+    "ⓘ-Erklärungen und Begriffe A–Z, Suche über alles",
+    "Raum per Skizze erfassen, Fotos und Sprachnotizen am Raum",
+    "Kunde aus dem Adressbuch, Angebot und Rechnung per E-Mail, Angebotsvorlagen",
+    "Aufmaß- und Abnahmeprotokoll mit Unterschrift als PDF",
+    "Passende Wärmepumpen zur Heizlast; Anleitung aktualisiert"
   ]
 }
