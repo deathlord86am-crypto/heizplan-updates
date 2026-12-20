@@ -1,11 +1,11 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "apk": "heizplan-2.apk",
-  "sha256": "ba6a4efd20d0853570e6d1bc7ec1a53d18a90e617603ca31335f65c175a8a087",
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apk": "heizplan-3.apk",
+  "sha256": "c3f35527a651b93a9c822537db4215d662264cb7a328aff96b0f1e294037988d",
   "neuerungen": [
-    "Hydraulischer Abgleich: Heizkörper Zweirohr, Einrohr und Fußbodenheizung, auch gemischt in einer Anlage",
-    "Fußbodenheizung mit beliebig vielen Heizkreisen und Längenangabe",
-    "Strangregulierventile und AB-QM, Pumpenauslegung und Einstellwerte-Protokoll als PDF"
+    "Heizkörperbibliothek: Kompakt-, Ventil-, Plan-, Vertikal-, Röhren-, Bad- und Gussheizkörper in allen Größen mit Leistung",
+    "Import von Herstellerdaten (CSV)",
+    "Nische per Kamerafoto ausmessen mit passenden Heizkörpervorschlägen"
   ]
 }
