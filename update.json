@@ -1,0 +1,9 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0",
+  "apk": "heizplan-1.apk",
+  "sha256": "92c49296429cd1ec5dba0a42e0d2c5396ea7164c885cea9541e0d9499c4b8f2f",
+  "neuerungen": [
+    "Erste Version mit Aufmaß, Heizlast, Heizflächen, Material, Angebot, Tabellenbuch und Katalog"
+  ]
+}
