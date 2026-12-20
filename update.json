@@ -1,11 +1,11 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apk": "heizplan-3.apk",
-  "sha256": "c3f35527a651b93a9c822537db4215d662264cb7a328aff96b0f1e294037988d",
+  "versionCode": 4,
+  "versionName": "1.3",
+  "apk": "heizplan-4.apk",
+  "sha256": "4772249c2d06fd0c1a38c78febf98047a3c4012b403f3550e9a6236f8a26ad76",
   "neuerungen": [
-    "Heizkörperbibliothek: Kompakt-, Ventil-, Plan-, Vertikal-, Röhren-, Bad- und Gussheizkörper in allen Größen mit Leistung",
-    "Import von Herstellerdaten (CSV)",
-    "Nische per Kamerafoto ausmessen mit passenden Heizkörpervorschlägen"
+    "Systemtemperaturen 75/65, 55/45 und 45/35 °C mit einem Tipp wählbar",
+    "Wärmeerzeuger auswählbar mit Empfehlung der passenden Systemtemperatur",
+    "Prüfung, ob die Heizflächen bei jeder Temperatur alle Räume versorgen"
   ]
 }
