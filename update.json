@@ -1,11 +1,10 @@
 {
-  "versionCode": 17,
-  "versionName": "1.11",
-  "apk": "heizplan-17.apk",
-  "sha256": "cbe517975c55b028beb14c3578c7423ff8ebb5019af294652b858e4da2192e14",
+  "versionCode": 18,
+  "versionName": "1.11.1",
+  "apk": "heizplan-18.apk",
+  "sha256": "7d330133f0687da3c342bff21831c2a5a1973064feb3a131b0d6936d621c7f56",
   "neuerungen": [
-    "Wissensdatenbank: Förderung (KfW, BAFA, Steuerbonus), Gebäudemodernisierungsgesetz, BGB/VOB, DVGW, F-Gase, Fristen – mit Quellen",
-    "Suche findet auch Wissens-Einträge",
-    "Bedienungsanleitung ergänzt"
+    "Ausmessen: verständliche Meldung, wenn die gemessene Höhe oder Breite nach Abzug der Abstände nicht reicht – keine negativen Maße mehr",
+    "Hinweis bei ungewöhnlichen Messwerten (Referenz oder Messpunkte prüfen)"
   ]
 }
