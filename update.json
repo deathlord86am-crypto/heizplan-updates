@@ -1,17 +1,10 @@
 {
-  "versionCode": 14,
-  "versionName": "1.9",
-  "apk": "heizplan-14.apk",
-  "sha256": "32244f5a8138ba3999817e3578869c498b58d13c92e724b70bbe2550d0c2e1fd",
+  "versionCode": 15,
+  "versionName": "1.9.1",
+  "apk": "heizplan-15.apk",
+  "sha256": "79fb7158b32f76de7e369daeecb0072a36aced7fc878d89d137ced0694c3606f",
   "neuerungen": [
-    "Bestätigung hydraulischer Abgleich als PDF (angelehnt an VdZ-Formular)",
-    "Vorlauftemperatur je Raum und Heizkurve mit Steilheit",
-    "Wärmepumpe: JAZ-Schätzung, Betriebskosten-Vergleich, Schallcheck nach TA Lärm",
-    "Datanorm-Preise und GAEB-Ausschreibungen einlesen",
-    "E-Rechnung (XRechnung) aus jeder Rechnung",
-    "Rechnungen und offene Posten mit Zahlungserinnerung und Export für den Steuerberater",
-    "Projekt als Datei senden und öffnen",
-    "Wartungserinnerung je Projekt",
-    "Bedienungsanleitung um alle Neuerungen ergänzt"
+    "„Weiter“ im Fortschritt reagiert jetzt immer und sagt, was als Nächstes zu tun ist",
+    "Schritt Gebäude gilt als erledigt, sobald Name, Kunde, Adresse oder Wärmeerzeuger eingetragen sind"
   ]
 }
