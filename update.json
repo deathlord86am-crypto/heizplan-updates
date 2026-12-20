@@ -1,14 +1,9 @@
 {
-  "versionCode": 12,
-  "versionName": "1.8",
-  "apk": "heizplan-12.apk",
-  "sha256": "c188fce1ff85a425aec7d1482e1f267b0aabd16cb4972e7083923bafbd135c36",
+  "versionCode": 13,
+  "versionName": "1.8.1",
+  "apk": "heizplan-13.apk",
+  "sha256": "470c9690662185a01a73fdc50e3ba3619c24e5f07bf2fe066e9f910422ff942d",
   "neuerungen": [
-    "Alle Reiter sichtbar, Fortschrittsleiste mit „Weiter“, einfache und Profi-Ansicht",
-    "ⓘ-Erklärungen und Begriffe A–Z, Suche über alles",
-    "Raum per Skizze erfassen, Fotos und Sprachnotizen am Raum",
-    "Kunde aus dem Adressbuch, Angebot und Rechnung per E-Mail, Angebotsvorlagen",
-    "Aufmaß- und Abnahmeprotokoll mit Unterschrift als PDF",
-    "Passende Wärmepumpen zur Heizlast; Anleitung aktualisiert"
+    "Behoben: Update brach ab, wenn automatische Suche und Knopf gleichzeitig luden"
   ]
 }
