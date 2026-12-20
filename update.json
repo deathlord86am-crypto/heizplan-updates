@@ -1,9 +1,17 @@
 {
-  "versionCode": 13,
-  "versionName": "1.8.1",
-  "apk": "heizplan-13.apk",
-  "sha256": "470c9690662185a01a73fdc50e3ba3619c24e5f07bf2fe066e9f910422ff942d",
+  "versionCode": 14,
+  "versionName": "1.9",
+  "apk": "heizplan-14.apk",
+  "sha256": "32244f5a8138ba3999817e3578869c498b58d13c92e724b70bbe2550d0c2e1fd",
   "neuerungen": [
-    "Behoben: Update brach ab, wenn automatische Suche und Knopf gleichzeitig luden"
+    "Bestätigung hydraulischer Abgleich als PDF (angelehnt an VdZ-Formular)",
+    "Vorlauftemperatur je Raum und Heizkurve mit Steilheit",
+    "Wärmepumpe: JAZ-Schätzung, Betriebskosten-Vergleich, Schallcheck nach TA Lärm",
+    "Datanorm-Preise und GAEB-Ausschreibungen einlesen",
+    "E-Rechnung (XRechnung) aus jeder Rechnung",
+    "Rechnungen und offene Posten mit Zahlungserinnerung und Export für den Steuerberater",
+    "Projekt als Datei senden und öffnen",
+    "Wartungserinnerung je Projekt",
+    "Bedienungsanleitung um alle Neuerungen ergänzt"
   ]
 }
