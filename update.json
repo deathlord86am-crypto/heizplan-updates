@@ -1,12 +1,14 @@
 {
-  "versionCode": 22,
-  "versionName": "1.13.1",
-  "apk": "heizplan-22.apk",
-  "sha256": "45338e9d610837c54b98a03e0e720f0a5924d1549b57ae5025aea4c435017f29",
+  "versionCode": 23,
+  "versionName": "1.14",
+  "apk": "heizplan-23.apk",
+  "sha256": "9f649464d35abc6776a65fc188693fb6cf651cb68834488bb8d77fceb6dc5569",
   "neuerungen": [
-    "Mehr Platz: Fortschritt im Projekt nur noch eine Zeile (Tipp zeigt die Schritte)",
-    "Untere Leiste, Rückgängig-Balken und Rechner-Knöpfe sauber auf kleinen Handys",
-    "Zahlenfelder nehmen nur echte Zahlen an; keine Anzeige von „∞“ oder „NaN“ mehr",
-    "Tabellenbuch: sinnvolle Nachkommastellen"
+    "Startseite „Heute“: zuletzt bearbeitet, offene Rechnungen, Wartungen, Angebote",
+    "Heizungen vergleichen (Gas, Wärmepumpe, Hybrid, Pellet) über 20 Jahre mit CO₂-Preis",
+    "Förderrechner KfW 458",
+    "Was bringt Dämmen? – Heizlast vorher/nachher, als Projekt „saniert“ speichern",
+    "Kundenmappe: alles in einem PDF; PDFs für Anlagenteile und Vergleich",
+    "Absturzprotokoll teilen; große Schrift und Tablets besser"
   ]
 }
