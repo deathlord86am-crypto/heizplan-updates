@@ -1,14 +1,14 @@
 {
-  "versionCode": 23,
-  "versionName": "1.14",
-  "apk": "heizplan-23.apk",
-  "sha256": "9f649464d35abc6776a65fc188693fb6cf651cb68834488bb8d77fceb6dc5569",
+  "versionCode": 24,
+  "versionName": "1.15",
+  "apk": "heizplan-24.apk",
+  "sha256": "d95a1e8f47d6c41ada2813fe82950ed98aedfa51ec3254a1794d778f09375710",
   "neuerungen": [
-    "Startseite „Heute“: zuletzt bearbeitet, offene Rechnungen, Wartungen, Angebote",
-    "Heizungen vergleichen (Gas, Wärmepumpe, Hybrid, Pellet) über 20 Jahre mit CO₂-Preis",
-    "Förderrechner KfW 458",
-    "Was bringt Dämmen? – Heizlast vorher/nachher, als Projekt „saniert“ speichern",
-    "Kundenmappe: alles in einem PDF; PDFs für Anlagenteile und Vergleich",
-    "Absturzprotokoll teilen; große Schrift und Tablets besser"
+    "Laser-Entfernungsmesser per Bluetooth (Leica DISTO, Bosch GLM/PLR C, Tastatur-Modus)",
+    "Maße sprechen",
+    "Typenschild fotografieren und lesen; Geräte im Projekt",
+    "Fotos mit Pfeil, Stift und Text beschriften",
+    "Rohrweiten- und Pumpenvorschlag im Abgleich",
+    "Bivalenzpunkt der Wärmepumpe"
   ]
 }
