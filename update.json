@@ -1,12 +1,12 @@
 {
-  "versionCode": 21,
-  "versionName": "1.13",
-  "apk": "heizplan-21.apk",
-  "sha256": "d1e5b9a2b8dc426cc9dcbb96fd8be193016a63cbd52d1b0efde53f2870eb37e7",
+  "versionCode": 22,
+  "versionName": "1.13.1",
+  "apk": "heizplan-22.apk",
+  "sha256": "45338e9d610837c54b98a03e0e720f0a5924d1549b57ae5025aea4c435017f29",
   "neuerungen": [
-    "Neue Rechner: Warmwasserspeicher (auch DIN 4708), Plattenwärmetauscher und Frischwasserstation",
-    "Neue Rechner: Ausdehnungsgefäße für Heizung, Trinkwasser und Solar",
-    "Neuer Rechner: Pufferspeicher (Wärmepumpe, Scheitholz, Pellet, Solar)",
-    "Rechner übernehmen Daten aus Projekten und schreiben Ergebnisse ins Material"
+    "Mehr Platz: Fortschritt im Projekt nur noch eine Zeile (Tipp zeigt die Schritte)",
+    "Untere Leiste, Rückgängig-Balken und Rechner-Knöpfe sauber auf kleinen Handys",
+    "Zahlenfelder nehmen nur echte Zahlen an; keine Anzeige von „∞“ oder „NaN“ mehr",
+    "Tabellenbuch: sinnvolle Nachkommastellen"
   ]
 }
