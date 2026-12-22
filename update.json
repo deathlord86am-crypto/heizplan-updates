@@ -1,14 +1,14 @@
 {
-  "versionCode": 24,
-  "versionName": "1.15",
-  "apk": "heizplan-24.apk",
-  "sha256": "d95a1e8f47d6c41ada2813fe82950ed98aedfa51ec3254a1794d778f09375710",
+  "versionCode": 25,
+  "versionName": "1.16",
+  "apk": "heizplan-25.apk",
+  "sha256": "f6f8df59ed7efdbfe1b04707c81fc83956eb02ea097b1bf05ac20154961baf2c",
   "neuerungen": [
-    "Laser-Entfernungsmesser per Bluetooth (Leica DISTO, Bosch GLM/PLR C, Tastatur-Modus)",
-    "Maße sprechen",
-    "Typenschild fotografieren und lesen; Geräte im Projekt",
-    "Fotos mit Pfeil, Stift und Text beschriften",
-    "Rohrweiten- und Pumpenvorschlag im Abgleich",
-    "Bivalenzpunkt der Wärmepumpe"
+    "Grundriss mit dem Finger zeichnen – Räume und Außenwände übernehmen",
+    "Fußbodenheizung komplett auslegen (Abstand, Kreise, Vorlauf)",
+    "Trinkwasser- und Gasleitung abschätzen",
+    "Lüftungskonzept prüfen",
+    "Anlagenschema in Hydraulik und Kundenmappe",
+    "PV und § 14a im Heizungsvergleich"
   ]
 }
