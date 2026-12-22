@@ -1,10 +1,16 @@
 {
-  "versionCode": 19,
-  "versionName": "1.11.2",
-  "apk": "heizplan-19.apk",
-  "sha256": "48d3f08ec5733a3c7b4f6f1fcbf57d9f406cf758cdf33a090a635faf3cdeb7a6",
+  "versionCode": 20,
+  "versionName": "1.12",
+  "apk": "heizplan-20.apk",
+  "sha256": "c8bf5d2382a76dc3c5ca600519ad90e17700bd7754afaba62512b40cd9829dd5",
   "neuerungen": [
-    "Absturz im Reiter Ergebnis behoben, wenn die Norm-Außentemperatur unsinnig eingetragen war – jetzt mit Hinweis",
-    "Neuer Zufallstest: 8.400 zufällige Bedienschritte in beliebiger Reihenfolge ohne Absturz"
+    "Neues Projekt mit Assistent: Genau (Raum für Raum) oder Schnell-Schätzung",
+    "Ergebnis mit Zusammenfassung und aufklappbaren Karten",
+    "Eigener Reiter Wärmepumpe, Reiterleiste zum Wischen",
+    "Rückgängig nach jedem Löschen",
+    "PDF und Teilen oben rechts im Projekt",
+    "Kamera-Messung Schritt für Schritt mit Lupe",
+    "Menü Mehr in Gruppen, schneller eingeben (Weiter-Taste, U-Werte wie zuletzt)",
+    "Absturz beim Wechsel von Wärmepumpe auf andere Heizung behoben"
   ]
 }
