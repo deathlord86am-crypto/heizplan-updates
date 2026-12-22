@@ -1,16 +1,12 @@
 {
-  "versionCode": 20,
-  "versionName": "1.12",
-  "apk": "heizplan-20.apk",
-  "sha256": "c8bf5d2382a76dc3c5ca600519ad90e17700bd7754afaba62512b40cd9829dd5",
+  "versionCode": 21,
+  "versionName": "1.13",
+  "apk": "heizplan-21.apk",
+  "sha256": "d1e5b9a2b8dc426cc9dcbb96fd8be193016a63cbd52d1b0efde53f2870eb37e7",
   "neuerungen": [
-    "Neues Projekt mit Assistent: Genau (Raum für Raum) oder Schnell-Schätzung",
-    "Ergebnis mit Zusammenfassung und aufklappbaren Karten",
-    "Eigener Reiter Wärmepumpe, Reiterleiste zum Wischen",
-    "Rückgängig nach jedem Löschen",
-    "PDF und Teilen oben rechts im Projekt",
-    "Kamera-Messung Schritt für Schritt mit Lupe",
-    "Menü Mehr in Gruppen, schneller eingeben (Weiter-Taste, U-Werte wie zuletzt)",
-    "Absturz beim Wechsel von Wärmepumpe auf andere Heizung behoben"
+    "Neue Rechner: Warmwasserspeicher (auch DIN 4708), Plattenwärmetauscher und Frischwasserstation",
+    "Neue Rechner: Ausdehnungsgefäße für Heizung, Trinkwasser und Solar",
+    "Neuer Rechner: Pufferspeicher (Wärmepumpe, Scheitholz, Pellet, Solar)",
+    "Rechner übernehmen Daten aus Projekten und schreiben Ergebnisse ins Material"
   ]
 }
