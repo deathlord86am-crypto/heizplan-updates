@@ -1,14 +1,13 @@
 {
-  "versionCode": 25,
-  "versionName": "1.16",
-  "apk": "heizplan-25.apk",
-  "sha256": "f6f8df59ed7efdbfe1b04707c81fc83956eb02ea097b1bf05ac20154961baf2c",
+  "versionCode": 26,
+  "versionName": "1.17",
+  "apk": "heizplan-26.apk",
+  "sha256": "f30cd255cf1bd3fa7d1f928acdd93f00b21f62f9daf102bd6429b5f999a07f3b",
   "neuerungen": [
-    "Grundriss mit dem Finger zeichnen – Räume und Außenwände übernehmen",
-    "Fußbodenheizung komplett auslegen (Abstand, Kreise, Vorlauf)",
-    "Trinkwasser- und Gasleitung abschätzen",
-    "Lüftungskonzept prüfen",
-    "Anlagenschema in Hydraulik und Kundenmappe",
-    "PV und § 14a im Heizungsvergleich"
+    "Gas-Prüfprotokoll mit Leitungsvolumen und Leckrate",
+    "Wartung je Gerät mit Checkliste und Messwerten",
+    "F-Gase-Logbuch mit Pflicht-Prüfung und PDF",
+    "Regiebericht mit Zeiten und Material – ins Angebot übernehmen",
+    "Termine in den Handy-Kalender"
   ]
 }
