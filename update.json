@@ -1,13 +1,13 @@
 {
-  "versionCode": 26,
-  "versionName": "1.17",
-  "apk": "heizplan-26.apk",
-  "sha256": "f30cd255cf1bd3fa7d1f928acdd93f00b21f62f9daf102bd6429b5f999a07f3b",
+  "versionCode": 27,
+  "versionName": "1.18",
+  "apk": "heizplan-27.apk",
+  "sha256": "73e4271ac0add54ebaec3019bed6855648a764e9128399a7c67518b46d9cf09c",
   "neuerungen": [
-    "Gas-Prüfprotokoll mit Leitungsvolumen und Leckrate",
-    "Wartung je Gerät mit Checkliste und Messwerten",
-    "F-Gase-Logbuch mit Pflicht-Prüfung und PDF",
-    "Regiebericht mit Zeiten und Material – ins Angebot übernehmen",
-    "Termine in den Handy-Kalender"
+    "App-Sperre mit Fingerabdruck oder PIN",
+    "Sicherung mit Passwort (verschlüsselt)",
+    "Widget „Wartungen fällig“ für den Startbildschirm",
+    "Angebot und Rechnung auf Englisch, Polnisch, Türkisch",
+    "Datenschutz-Seite und Testversionen (Beta)"
   ]
 }
