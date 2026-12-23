@@ -1,13 +1,11 @@
 {
-  "versionCode": 27,
-  "versionName": "1.18",
-  "apk": "heizplan-27.apk",
-  "sha256": "73e4271ac0add54ebaec3019bed6855648a764e9128399a7c67518b46d9cf09c",
+  "versionCode": 28,
+  "versionName": "1.19",
+  "apk": "heizplan-28.apk",
+  "sha256": "d18b9ed877efc72c01b53f1d4a9f75d8bcc2099433da1098b7a62136fdc24e93",
   "neuerungen": [
-    "App-Sperre mit Fingerabdruck oder PIN",
-    "Sicherung mit Passwort (verschlüsselt)",
-    "Widget „Wartungen fällig“ für den Startbildschirm",
-    "Angebot und Rechnung auf Englisch, Polnisch, Türkisch",
-    "Datenschutz-Seite und Testversionen (Beta)"
+    "Großhändler-Shop mit eigenem Zugang (IDS-Connect): Warenkorb holen und senden",
+    "App auf Englisch, Polnisch und Türkisch",
+    "Datenschutzerklärung mit Anbieter"
   ]
 }
