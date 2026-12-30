@@ -1,11 +1,11 @@
 {
-  "versionCode": 28,
-  "versionName": "1.19",
-  "apk": "heizplan-28.apk",
-  "sha256": "d18b9ed877efc72c01b53f1d4a9f75d8bcc2099433da1098b7a62136fdc24e93",
+  "versionCode": 29,
+  "versionName": "1.20",
+  "apk": "heizplan-29.apk",
+  "sha256": "53dc727aea97aec454096bd15c8305629922eb83ade0e6b5c98a4a467c40adda",
   "neuerungen": [
-    "Großhändler-Shop mit eigenem Zugang (IDS-Connect): Warenkorb holen und senden",
-    "App auf Englisch, Polnisch und Türkisch",
-    "Datenschutzerklärung mit Anbieter"
+    "PDF-Einlesen: Berichte mit einer Seite je Raum (z. B. Heizreport) werden richtig erkannt",
+    "Gebäudeheizlast: Norm-Heizlast hat Vorrang vor der Schätzung aus dem Verbrauch",
+    "Förderung: Stichtag und Wissensdatenbank auf Stand Ende Dezember 2026"
   ]
 }
